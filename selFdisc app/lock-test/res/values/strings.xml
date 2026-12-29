@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">selFdisc lock test</string>
+    <string name="service_description">Sees which app is open and sends you home from blocked apps during a two-minute test. Android also passes it window-change events, which can contain titles or dialog text. It only uses the app name from them. It has no internet permission.</string>
+</resources>

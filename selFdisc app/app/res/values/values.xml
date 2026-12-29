@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">selFdisc</string>
+    <string name="service_description">Sees which app is open and sends you back during your morning routine and lockdown. Android also passes it window-change events, which can contain titles or dialog text. It only uses the app name from them. It has no internet permission. Switching this off stops all blocking.</string>
+    <style name="AppTheme" parent="@android:style/Theme.DeviceDefault.DayNight">
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+</resources>
